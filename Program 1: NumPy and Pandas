@@ -8,7 +8,17 @@ b = np.array([1, 2, 3, 4])
 print("Addition:", a+b)
 print("Subtraction:", a-b)
 print("Multiplication:", a*b)
-…
+print("Mean:", np.mean(a))
+
+# DataFrame creation
+data = {
+    'Name': ['Ram', 'Sam', 'John'],
+    'Age': [20, 21, 22],
+    'Marks': [80, 90, 85]
+}
+
+df = pd.DataFrame(data)
+
 print("\nDataFrame:")
 print(df)
 
