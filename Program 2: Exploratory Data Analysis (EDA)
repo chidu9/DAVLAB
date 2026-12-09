@@ -1,0 +1,38 @@
+import pandas as pd
+
+# 1. Create dataset
+data = {
+    'Name': ['A', 'B', 'C', 'A'],
+    'Age': [20, 21, None, 20],
+    'Marks': [80, 90, 85, 80]
+}
+
+df = pd.DataFrame(data)
+
+# 2. Display complete dataset
+print("Complete Dataset:")
+print(df)
+
+# 3. Display first 5 rows
+print("\nFirst Rows:")
+print(df.head())
+
+# 4. Display last 5 rows
+print("\nLast Rows:")
+print(df.tail())
+
+# 5. Display dataset information
+print("\nDataset Information:")
+df.info()
+
+# 6. Descriptive Statistics
+print("\nDescriptive Statistics:")
+print(df.describe())
+
+# 7. Check Missing Values
+print("\nMissing Values:")
+print(df.isnull().sum())
+
+# 8. Check Duplicate Rows
+print("\nDuplicate Values:")
+print(df.duplicated().sum())
