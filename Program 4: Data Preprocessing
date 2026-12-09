@@ -1,0 +1,30 @@
+import pandas as pd
+
+data = {
+    'Age': [20, None, 22, 23],
+    'Marks': [80, 90, None, 70],
+    'City': ['Mysuru', None, 'Bangalore', 'Delhi']
+}
+
+df = pd.DataFrame(data)
+
+print("Original Data:")
+print(df)
+
+# Mean imputation
+df['Age'] = df['Age'].fillna(df['Age'].mean())
+
+# Median imputation
+df['Marks'] = df['Marks'].fillna(df['Marks'].median())
+
+# Forward fill
+df['City'] = df['City'].ffill()
+
+# Backward fill
+df['City'] = df['City'].bfill()
+
+# Encoding categorical variables
+df = pd.get_dummies(df, columns=['City'])
+
+print("After Preprocessing:")
+print(df)
