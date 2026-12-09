@@ -1,0 +1,19 @@
+import numpy as np
+import pandas as pd
+
+# NumPy operations
+a = np.array([10, 20, 30, 40])
+b = np.array([1, 2, 3, 4])
+
+print("Addition:", a+b)
+print("Subtraction:", a-b)
+print("Multiplication:", a*b)
+…
+print("\nDataFrame:")
+print(df)
+
+print("\nIndexing:")
+print(df['Name'])
+
+print("\nSlicing:")
+print(df.iloc[0:2, 0:2])
